@@ -1,6 +1,4 @@
-# Cuck Code
-
-Because that is what software engineering has become.
+# Harness
 
 A naive implementation of Claude Code in under 300 lines of Python.
 
